@@ -13,7 +13,7 @@
     "url": "https://github.com/spring-io/antora-extensions/issues"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=20.0.0"
   },
   "scripts": {
     "build": "npm test && npm run lint",
@@ -55,11 +55,11 @@
   ],
   "dependencies": {
     "@antora/expand-path-helper": "~3.0",
+    "@xhmikosr/decompress": "^11.1.4",
     "archiver": "^8.0.0",
     "asciinema-player": "^3.6.1",
     "cache-directory": "~2.0",
     "ci": "^2.3.0",
-    "decompress": "4.2.1",
     "fast-xml-parser": "^5.3.4",
     "handlebars": "latest"
   },
